@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.he{
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("https://i.pinimg.com/736x/82/92/d7/8292d7783cec70bd9e0671f9230eb1c0.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    backdrop-filter: blur(8px);
+
+    background: transparent;
+}
